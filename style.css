@@ -1,0 +1,368 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto auto auto;
+    grid-template-areas: 
+                       "header header header"
+                        "content1 content1 content1"
+                        "main main main"
+                        "about about about"
+                        "contact contact contact"
+                        "footer footer footer";
+}
+
+.item1{
+    grid-area: header;
+    background-color:rgb(12,22,58) ;
+    position: sticky;
+    top: 0;
+    z-index:100;
+    height:80px;
+}
+
+.item2{
+    grid-area: content1;
+    /* width: 1000px; */
+    background-color: #35D5A8;
+    min-height: 700px;
+}
+.item3{
+    grid-area: main;
+    min-height: 700px;
+}
+.item4{
+    grid-area: about;
+    background-color: #35D5A8;
+    min-height: 500px;
+}
+.item5{
+    grid-area: contact;
+    min-height: 900px;
+}
+
+.item6{
+    grid-area: footer;
+    background-color: rgb(12,22,58) ;
+    height: 300px;
+}
+.item1 UL{
+    display: flex;
+    justify-content: end;
+    list-style: none;
+    margin-top: -21px;
+    padding-right: 130px;
+    gap: 10px;
+    font-weight: 600;
+    height: 20px;
+}
+.item1 ul a{
+    color: white;
+    text-decoration: none;
+    font-family:'poppins',sans-serif;
+}
+
+.item1 h1{
+   color: white;
+   margin-top: 27px;
+   margin-left: 90px;
+   font-size: 22px;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+ul li a{
+    padding: 15px 10px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    color: #fff;
+    text-decoration:none;
+    letter-spacing: 0.5px;
+}
+nav a:hover {
+    background-color:#1abc9c;
+    color: #fff;
+}
+.item2{
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction: column;
+}
+.item2 .box1{
+   background-color: rgb(12,22,58);
+   border-radius: 50%;
+}
+.item2 h1{
+    padding-top: 50px;
+    color: white;
+    font-size: 60px;
+    font-weight: 700;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.item2 .starline{
+    display: flex;
+    align-items: center;
+    margin-left: 22px;
+}
+.line1{
+    background-color: white;
+    border-radius: 10px;
+    width: 100px;
+    height: 5px;
+    margin-right: -60px;
+}
+.line2{
+    background-color: white;
+    border-radius: 10px;
+    width: 100px;
+    height: 5px;
+    margin-left: -60px;
+}
+h3{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+
+}
+.starline2{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-right: 10px;
+}
+.line3{
+    background-color: rgb(12,22,58);
+    width: 100px;
+    height: 5px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.line4{
+    background-color: rgb(12,22,58);
+    height: 5px;
+    width: 100px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.container2{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    column-gap: 30px;
+}
+.wrapper{
+    display: flex;
+    justify-content: center;
+    min-height: 70vh;
+    
+}
+ 
+.boxes{
+    position: relative;
+    overflow: hidden;
+}
+.boxes img{
+    width: 100%;
+    display: block;
+    transition: .4s;
+    border: 2px solid;
+}
+.plus{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 50px;
+    opacity: 0;
+    transition: .4s;
+    pointer-events: none;
+}
+.boxes:hover img{
+   filter: brightness(40%);
+}
+.boxes:hover .plus{
+    opacity: 1;
+}
+.starline3{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.starline3 .line{
+   width: 100px;
+   background-color: white;
+   height: 5px;
+   border-radius: 10px;
+   margin-top: 10px;
+}
+.container4{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-left: 35px;
+}
+.container4 div{
+    color: white;
+    font-size: 17px;
+    font-weight: 400;
+    font-family:'Times New Roman', Times, serif;
+}
+.container5{
+    text-align: center;
+}
+.btn1{
+    background-color: #35D5A8;
+    border: 2px solid #ffffff;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 10px;
+    display: inline-flex;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-radius: 5px;
+    justify-content: center;
+
+}
+.btn1:hover{
+   background: #f0f0f0;
+}
+.btn1:active{
+    transform: translateY(-3px);
+}
+.iconimg{
+    width: 18px;
+    height: 18px;
+}
+.btn1:hover{
+    background:transparent;
+    color :white;
+}
+
+.starline4{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.starline4 img{
+    width: 30px;
+}
+.starline4 .line{
+    background-color: rgb(12,22,58);
+    height: 5px;
+    width: 100px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.search{
+    position: relative;
+    width:60%;
+    margin: 35px 0 10px;
+    left: 450px;
+}
+.search input{
+    width: 60%;
+    border: none;
+    border-bottom: 2px solid #d6d6d6;
+    padding: 15px;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    font-size: 20px;
+    padding:14px 10 6px;
+    outline: none;
+    padding-bottom: 10px;
+}
+.search label{
+    position: absolute;
+    left: 10px;
+    top:5px;
+    color: #2e2e2e;
+    transition: 0.3s ease;
+}
+
+.search .input:focus ~ label,
+.search .input:valid ~ label {
+    top: 0;
+    font-size:10px;
+    color: #6c756c;
+}
+.search .input:focus {
+  box-shadow: 0px 0px 8px rgba(0, 42, 105, .45);
+}
+.search textarea .input{
+    height: 80%;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    font-size: 20px;
+}
+.search textarea label{
+    color: #2e2e2e;
+}
+
+textarea{
+    width: 60%;
+    height: 200px;
+    padding: 15px;
+}
+
+.btn2 a{
+    border: none;
+    text-decoration: none;
+    color: white;
+    width: 50px;
+}
+
+.btn2{
+    width: 60px;
+    height: 40px;
+    background-color: #1abc9c;
+    border: none;
+    border-radius: 5px;
+}
+.item6{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+.item6 .container7 .symbol{
+    width: 30px;
+}
+
+.container8{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.item6 h1{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 700;
+    font-size: 25px;
+}
+.item6 .container9{
+    position: relative;
+    left: 105px;
+}
+.item6 .container7{
+    position: relative;
+    left: 35px;
+}
+.item6 .container6{
+    position: relative;
+    left: 20px;
+}
+.item6 h4{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+.container9 h4 a{
+    text-decoration: none;
+    color: #1abc9c;
+}
